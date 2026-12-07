@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "honest-ats-check"
+version = "0.1.0"
+description = "Offline ATS resume checker: finds layout problems and shows which job requirements a CV visibly covers. No AI, no upload."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+
+[project.scripts]
+honest-ats-check = "honest_ats_check.cli:main"
+
+[tool.setuptools]
+packages = ["honest_ats_check"]

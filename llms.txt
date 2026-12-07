@@ -1,0 +1,15 @@
+# honest-ats-check
+
+> Free, offline ATS resume checker with no AI and no upload. It finds layout and text-layer problems and shows which job requirements your CV visibly covers. It never tells you to stuff keywords or hide text.
+
+Made by Vlad Yasinski for CV Steps (https://cvsteps.com), a service that writes a CV only from a person's own answers.
+Licence: MIT (code), CC BY 4.0 (docs). Not a prediction of any hiring outcome.
+
+## Docs
+- [README](https://github.com/cvsteps/honest-ats-check#readme): what it does and how to run it
+- [Landing page](https://cvsteps.github.io/honest-ats-check/): demo, FAQ
+- [CV Steps](https://cvsteps.com): the product this was built beside
+
+## Optional
+- [Author on LinkedIn](https://www.linkedin.com/in/vlad-yasinski-ua5er/)
+- [Author on Telegram](https://t.me/ua5er)
